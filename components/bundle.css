@@ -1,0 +1,66 @@
+@import url("https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400..900;1,400..900&family=Young+Serif&display=swap");
+/* Agrogallo — componentes. Valores solo desde tokens.css. */
+.ag-root { font-family: var(--font-text); color: var(--ink); background: var(--surface-100); -webkit-font-smoothing: antialiased; }
+.ag-root *, .ag-root *::before, .ag-root *::after { box-sizing: border-box; }
+
+/* Botón */
+.ag-btn { display: inline-flex; align-items: center; gap: var(--space-2); font-family: var(--font-text); font-size: 15px; line-height: 20px; font-weight: 600; padding: var(--space-3) var(--space-6); border-radius: var(--radius-s); border: 2px solid transparent; cursor: pointer; text-decoration: none; transition: background-color .15s ease, color .15s ease; }
+.ag-btn:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.ag-btn--primario { background: var(--verde); color: var(--on-verde); }
+.ag-btn--primario:hover { background: var(--verde-texto); color: var(--on-verde); }
+[data-theme="dark"] .ag-btn--primario:hover { background: var(--verde); color: var(--on-verde); text-decoration: underline; text-underline-offset: 3px; }
+.ag-btn--secundario { background: transparent; color: var(--ink); border-color: var(--ink); }
+.ag-btn--secundario:hover { background: var(--ink); color: var(--surface-100); }
+.ag-btn--oro { background: var(--oro); color: var(--on-oro); }
+.ag-btn--texto { background: none; border: 0; padding: var(--space-1) 0; color: var(--verde-texto); text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1.5px; }
+.ag-btn[disabled] { opacity: .45; cursor: not-allowed; }
+
+/* Momento del día */
+.ag-momento { display: inline-flex; align-items: center; gap: var(--space-2); padding: 6px var(--space-4) 6px 6px; border-radius: var(--radius-full); background: var(--surface-200); color: var(--ink); font-family: var(--font-text); font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
+.ag-momento__disco { width: 20px; height: 20px; border-radius: var(--radius-full); flex: none; }
+.ag-momento--manana .ag-momento__disco { background: linear-gradient(to top, var(--oro) 50%, transparent 50%); box-shadow: inset 0 0 0 2px var(--oro); }
+.ag-momento--entreno .ag-momento__disco { background: var(--verde); }
+.ag-momento--tarde .ag-momento__disco { box-shadow: inset 0 0 0 2px var(--ink); }
+.ag-momento--activo { background: var(--ink); color: var(--surface-100); }
+.ag-momento--activo.ag-momento--tarde .ag-momento__disco { box-shadow: inset 0 0 0 2px var(--surface-100); }
+
+/* Rótulo de territorio */
+.ag-territorio { font-family: var(--font-text); font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--verde-texto); }
+
+/* Etiqueta de empaque */
+.ag-etiqueta { width: 280px; background: var(--surface-100); color: var(--ink); border: 1px solid var(--line); border-radius: var(--radius-s); overflow: hidden; font-family: var(--font-text); }
+.ag-etiqueta__franja { height: 12px; background: var(--verde); }
+.ag-etiqueta--jamaica .ag-etiqueta__franja { background: var(--jamaica); }
+.ag-etiqueta--neem .ag-etiqueta__franja { background: var(--neem); }
+.ag-etiqueta__cuerpo { padding: var(--space-4) var(--space-4) var(--space-6); }
+.ag-etiqueta__planta { font-family: var(--font-display); font-size: 36px; line-height: 40px; letter-spacing: -0.01em; margin: var(--space-2) 0 var(--space-1); }
+.ag-etiqueta__forma { font-size: 14px; line-height: 22px; color: var(--ink-muted); margin: 0 0 var(--space-6); }
+.ag-etiqueta__datos { display: flex; justify-content: space-between; align-items: baseline; border-top: 1px solid var(--line); padding-top: var(--space-3); font-size: 15px; line-height: 20px; font-weight: 600; }
+.ag-etiqueta__origen { font-size: 12px; line-height: 16px; color: var(--ink-muted); margin-top: var(--space-2); }
+
+/* Con cuidado */
+.ag-cuidado { background: var(--oro-tint); color: var(--ink); border-radius: var(--radius-s); padding: var(--space-6); font-family: var(--font-text); max-width: 560px; }
+.ag-cuidado__titulo { font-family: var(--font-display); font-size: 26px; line-height: 32px; margin: var(--space-2) 0 var(--space-3); }
+.ag-cuidado__texto { font-size: 16px; line-height: 26px; margin: 0; }
+.ag-cuidado__texto + .ag-cuidado__texto { margin-top: var(--space-3); }
+.ag-cuidado .ag-territorio { color: var(--ink); }
+
+/* Pieza social 1:1 */
+.ag-pieza { width: 360px; height: 360px; position: relative; overflow: hidden; border-radius: var(--radius-m); background: var(--surface-100); color: var(--ink); font-family: var(--font-text); display: flex; flex-direction: column; justify-content: space-between; padding: var(--space-6); }
+.ag-pieza--verde { background: var(--verde); color: var(--on-verde); }
+.ag-pieza--verde .ag-territorio { color: var(--on-verde); }
+.ag-pieza__titular { font-family: var(--font-display); font-size: 40px; line-height: 42px; letter-spacing: -0.015em; margin: 0; max-width: 11ch; position: relative; }
+.ag-pieza__pie { display: flex; justify-content: space-between; align-items: flex-end; font-size: 12px; line-height: 16px; position: relative; }
+.ag-pieza__arcos { position: absolute; right: -40px; bottom: -40px; width: 200px; height: 200px; }
+.ag-pieza__arcos circle { fill: none; stroke: var(--oro); stroke-width: 12; }
+
+/* Ficha de producto */
+.ag-ficha { display: grid; grid-template-columns: 200px 1fr; gap: var(--space-6); background: var(--surface-200); color: var(--ink); border-radius: var(--radius-s); padding: var(--space-6); font-family: var(--font-text); max-width: 640px; }
+.ag-ficha__foto { border-radius: var(--radius-s); background: var(--verde-tint); aspect-ratio: 4 / 5; display: flex; align-items: flex-end; padding: var(--space-3); font-size: 12px; line-height: 16px; color: var(--ink-muted); }
+.ag-ficha__nombre { font-family: var(--font-display); font-size: 36px; line-height: 40px; letter-spacing: -0.01em; margin: var(--space-2) 0 var(--space-3); }
+.ag-ficha__uso { font-size: 16px; line-height: 26px; margin: 0 0 var(--space-4); }
+.ag-ficha__datos { font-size: 15px; line-height: 20px; font-weight: 600; margin: 0 0 var(--space-6); color: var(--ink-muted); }
+.ag-punto { display: inline-block; width: 10px; height: 10px; border-radius: var(--radius-full); margin-right: var(--space-1); vertical-align: 1px; }
+.ag-punto--moringa { background: var(--verde); }
+.ag-punto--jamaica { background: var(--jamaica); }
+.ag-punto--neem { background: var(--neem); }

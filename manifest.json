@@ -1,0 +1,76 @@
+{
+  "manifestVersion": 3,
+  "name": "Agrogallo · Design system",
+  "namespace": "Agrogallo",
+  "files": [
+    "assets/Logos/README.md",
+    "components/Boton/README.md",
+    "components/ConCuidado/README.md",
+    "components/Etiqueta/README.md",
+    "components/FichaProducto/README.md",
+    "components/Momento/README.md",
+    "components/PiezaSocial/README.md",
+    "components/bundle.css",
+    "tokens.css",
+    "voz.md"
+  ],
+  "libraries": [],
+  "components": [
+    {
+      "name": "Boton",
+      "group": "Acciones",
+      "summary": "Botón de acción de Agrogallo, de bordes casi rectos y con un verbo claro."
+    },
+    {
+      "name": "ConCuidado",
+      "group": "Producto",
+      "summary": "Bloque de precauciones del territorio CON CUIDADO: dice lo que hay que saber, con calma y completo."
+    },
+    {
+      "name": "Etiqueta",
+      "group": "Producto",
+      "summary": "Etiqueta frontal del empaque de 100 g: el nombre de la planta manda y el resto son datos."
+    },
+    {
+      "name": "FichaProducto",
+      "group": "Producto",
+      "summary": "Ficha de producto para web, catálogo y WhatsApp: el momento primero, la planta después."
+    },
+    {
+      "name": "Momento",
+      "group": "Marca",
+      "summary": "Chip que dice en qué momento del día entra la planta: es la regla que aprueba cada pieza."
+    },
+    {
+      "name": "PiezaSocial",
+      "group": "Contenido",
+      "summary": "Plantilla de post 1:1 para Instagram: un territorio, una frase y un momento del día."
+    }
+  ],
+  "assetGroups": [
+    {
+      "name": "Logos",
+      "tile": "l",
+      "order": [
+        "agrogallo-logo.png"
+      ],
+      "files": [
+        {
+          "path": "assets/Logos/agrogallo-logo.png",
+          "id": "97b30d1e32e3590151179632ad63ec2b"
+        }
+      ]
+    }
+  ],
+  "storage": {
+    "files": {
+      "assets/Logos/agrogallo-logo.png": {
+        "store": "blob",
+        "id": "97b30d1e32e3590151179632ad63ec2b",
+        "bytes": 83938,
+        "type": "image/png"
+      }
+    },
+    "blobBytesUsed": 83938
+  }
+}

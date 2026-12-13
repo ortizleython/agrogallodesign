@@ -1,0 +1,12 @@
+<!-- @dsCard group="Acciones" height=150 subtitle="Primario, secundario, oro y texto" -->
+<!doctype html>
+<html><body class="ag-root" style="margin:0;padding:24px;">
+<div style="display:flex;flex-wrap:wrap;gap:16px;align-items:center;">
+  <a class="ag-btn ag-btn--primario" href="#">Comprar moringa</a>
+  <a class="ag-btn ag-btn--secundario" href="#">Ver las tres plantas</a>
+  <a class="ag-btn ag-btn--oro" href="#">Elige tu momento</a>
+  <a class="ag-btn ag-btn--texto" href="#">Conoce de dónde viene</a>
+  <button class="ag-btn ag-btn--primario" disabled>Agotado</button>
+</div>
+<script>document.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();});});</script>
+</body></html>

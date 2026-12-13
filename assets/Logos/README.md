@@ -1,0 +1,1 @@
+Logo de Agrogallo en PNG con fondo transparente (446 × 272 px), copiado del archivo del cliente. Tintas: verde #01864f y oro #eeb01d. Solo sobre fondos claros (`surface-100`, `surface-200`, `oro-tint`, blanco). A este tamaño sirve para pantalla; para impresión y empaque hace falta el vector del cliente.

@@ -1,0 +1,125 @@
+/* Agrogallo · Design system — generated from tokens.json */
+:root, [data-theme="light"] {
+  --verde: #01864f; /* Verde del gallo, tomado del logo. Color de identidad: bloques grandes, botón primario, empaque. Como texto solo a 24px o más sobre surface-100 (4.2:1); para texto pequeño usa verde-texto. Texto encima: on-verde. */
+  --oro: #eeb01d; /* Oro de las plumas del logo. Acento: momentos del día, arcos, un solo bloque por pieza. Nunca texto sobre papel. Texto encima: on-oro. */
+  --surface-100: #f7f3e8; /* Fondo de página y de pieza. Papel cálido en claro, campo de noche en oscuro. */
+  --surface-200: #efe8d6; /* Superficie elevada: fichas, etiquetas, bandas de sección sobre surface-100. */
+  --ink: #14231b; /* Texto principal sobre surface-100, surface-200, verde-tint y oro-tint (más de 10:1 en ambos temas). */
+  --ink-muted: #4e5a52; /* Texto secundario, notas, pies de foto y borde de controles sobre surface-100, surface-200 y verde-tint (5.8:1 o más). */
+  --verde-texto: #00744a; /* Verde para texto pequeño y enlaces sobre surface-100, surface-200, verde-tint y oro-tint (4.6:1 o más). Derivado del verde del logo. */
+  --line: #d9cfb6; /* Filetes decorativos y divisores. No sirve como borde de un control: para eso, ink-muted. */
+  --on-verde: #ffffff; /* Texto e íconos sobre verde (4.6:1). */
+  --on-oro: #14231b; /* Texto sobre oro (8.4:1). Nunca blanco sobre oro. */
+  --verde-tint: #dcebdd; /* Fondo suave de la moringa y del territorio LA PLANTA. Texto: ink, ink-muted o verde-texto. */
+  --oro-tint: #f6e3ae; /* Fondo del bloque CON CUIDADO y de notas importantes. Texto: ink. */
+  --jamaica: #9b1d3f; /* Color de producto de la flor de jamaica: franja de etiqueta y punto de producto. Solo relleno, con on-producto encima. Propuesta, no viene del logo. */
+  --neem: #5e6b2e; /* Color de producto de la hoja de neem: franja de etiqueta y punto de producto. Solo relleno, con on-producto encima. Propuesta, no viene del logo. */
+  --on-producto: #ffffff; /* Texto sobre jamaica (7.9:1) y neem (5.8:1). */
+  --focus: #14231b; /* Anillo de foco de 2px, separado 2px del control. Más de 7:1 sobre todas las superficies. */
+}
+[data-theme="dark"] {
+  --verde: #01864f;
+  --oro: #eeb01d;
+  --surface-100: #0f2219;
+  --surface-200: #163024;
+  --ink: #f3eee0;
+  --ink-muted: #b4bdb4;
+  --verde-texto: #5cc48e;
+  --line: #2c4638;
+  --on-verde: #ffffff;
+  --on-oro: #14231b;
+  --verde-tint: #1d3a2b;
+  --oro-tint: #3a321a;
+  --jamaica: #9b1d3f;
+  --neem: #5e6b2e;
+  --on-producto: #ffffff;
+  --focus: #eeb01d;
+}
+:root {
+  --space-1: 4px; /* Entre un punto de producto y su texto. */
+  --space-2: 8px; /* Dentro de chips de momento; entre rótulo y titular. */
+  --space-3: 12px; /* Relleno vertical de botones; grosor de los arcos. */
+  --space-4: 16px; /* Relleno de etiquetas; separación entre párrafos. */
+  --space-6: 24px; /* Relleno de fichas y del bloque CON CUIDADO. */
+  --space-8: 32px; /* Margen de pieza social a 1080 px escalada; separación entre componentes. */
+  --space-12: 48px; /* Separación entre bloques de una página. */
+  --space-18: 72px; /* Aire alrededor de un titular display-xl. */
+  --space-28: 112px; /* Separación entre secciones web. */
+  --radius-s: 4px; /* Botones, etiquetas, fichas y campos. La marca es de bordes casi rectos. */
+  --radius-m: 12px; /* Fotos y piezas sociales recortadas. */
+  --radius-full: 999px; /* Chips de momento, puntos de producto y discos: el círculo del logo. */
+  --font-display: "Young Serif", Georgia, serif;
+  --font-text: "Schibsted Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --text-display-xl: 400 88px/84px var(--font-display); /* Portadas y una sola frase por pieza. Máximo dos líneas. */
+  --text-display-l: 400 56px/56px var(--font-display); /* Titular de post, banner y sección web. */
+  --text-display-m: 400 36px/40px var(--font-display); /* Nombre de producto en ficha y empaque. */
+  --text-title: 400 26px/32px var(--font-display); /* Subtítulo de sección y titular de historia. */
+  --text-lead: 400 20px/30px var(--font-text); /* Entrada de sección, primera línea de caption larga. */
+  --text-body: 400 16px/26px var(--font-text); /* Texto corrido en web, fichas y modo de uso. */
+  --text-body-s: 400 14px/22px var(--font-text); /* Notas, precauciones en empaque, pies de foto. */
+  --text-dato: 600 15px/20px var(--font-text); /* Gramaje, formato y datos de etiqueta. */
+  --text-label: 600 12px/16px var(--font-text); /* Territorios, momentos y rótulos. Siempre en mayúsculas. */
+}
+.display-xl {
+  font-family: var(--font-display);
+  font-size: 88px;
+  line-height: 84px;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+}
+.display-l {
+  font-family: var(--font-display);
+  font-size: 56px;
+  line-height: 56px;
+  font-weight: 400;
+  letter-spacing: -0.015em;
+}
+.display-m {
+  font-family: var(--font-display);
+  font-size: 36px;
+  line-height: 40px;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+.title {
+  font-family: var(--font-display);
+  font-size: 26px;
+  line-height: 32px;
+  font-weight: 400;
+  letter-spacing: -0.005em;
+}
+.lead {
+  font-family: var(--font-text);
+  font-size: 20px;
+  line-height: 30px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.body {
+  font-family: var(--font-text);
+  font-size: 16px;
+  line-height: 26px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.body-s {
+  font-family: var(--font-text);
+  font-size: 14px;
+  line-height: 22px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.dato {
+  font-family: var(--font-text);
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.label {
+  font-family: var(--font-text);
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+}

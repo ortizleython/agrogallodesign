@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agrogallo · Design system</title>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components/bundle.css">
+<!-- Página generada a partir de components/*/preview.html. No editar a mano. -->
+<style>
+  body { margin: 0; background: var(--surface-100); color: var(--ink); font-family: var(--font-text); }
+  .ds-top { display:flex; justify-content:space-between; align-items:center; gap: var(--space-4); padding: var(--space-6) var(--space-8); border-bottom: 1px solid var(--line); }
+  .ds-top h1 { font: var(--text-title); margin: 0; }
+  .ds-main { max-width: 1100px; margin: 0 auto; padding: var(--space-8); }
+  .ds-sec { margin-bottom: var(--space-12); }
+  .ds-h2 { font: var(--text-title); margin: 0; }
+  .ds-sub { font: var(--text-body-s); color: var(--ink-muted); margin: var(--space-1) 0 0; }
+  .ds-card { margin-top: var(--space-4); border: 1px solid var(--line); border-radius: var(--radius-s); overflow: hidden; }
+  .ds-card a { pointer-events: none; }
+</style>
+</head>
+<body>
+<header class="ds-top">
+  <h1>Agrogallo · Design system</h1>
+  <button class="ag-btn ag-btn--secundario" type="button" onclick="var r=document.documentElement;r.dataset.theme=r.dataset.theme==='dark'?'light':'dark';">Cambiar tema</button>
+</header>
+<main class="ds-main">
+  <section class="ds-sec">
+    <h2 class="ds-h2">Portada</h2>
+    <div class="ds-card"><div class="ag-root" style="margin:0;overflow:auto;">
+<style>
+  .cv { position: relative; width: 960px; height: 288px; background: var(--surface-100); overflow: hidden; }
+  .cv svg { position: absolute; inset: 0; }
+  .verde { fill: var(--verde); }
+  .oro { fill: var(--oro); }
+  .ink { fill: var(--ink); }
+  .tint { fill: var(--verde-tint); }
+  [data-theme="dark"] .tint { fill: var(--verde-texto); }
+  .pluma { fill: none; stroke: var(--oro); stroke-width: var(--space-3); }
+  .cv__texto { position: absolute; left: 48px; bottom: 40px; max-width: 440px; }
+  .cv__nombre { font-family: var(--font-display); font-size: 88px; line-height: 84px; letter-spacing: -0.02em; color: var(--ink); margin: 0; }
+  .cv__lema { font-family: var(--font-text); font-size: 14px; line-height: 22px; color: var(--ink-muted); margin: 12px 0 0; }
+</style>
+<div class="cv">
+  <svg width="960" height="288" viewBox="0 0 960 288" aria-hidden="true">
+    <!--
+      blocks: verde 224×224 (space-28×2) bleeding top; oro 160×112 and ink 160×176 bleeding right; verde-tint band 224×64 (space-8×2) for relief
+      arrangement: one tall slab with a stacked pair on its right, all flush, square corners like radius-s
+      pattern: literal motif, concentric half-rings in oro, because the logo's tail is drawn as gold half-rings over green
+      steps/radii: ring pitch space-8 (32px), stroke space-3 (12px), loose ring r=30 at radius-full
+    -->
+    <rect class="verde" x="576" y="0" width="224" height="224"/>
+    <rect class="tint" x="576" y="224" width="224" height="64"/>
+    <rect class="oro" x="800" y="0" width="160" height="112"/>
+    <rect class="ink" x="800" y="112" width="160" height="176"/>
+    <path class="pluma" d="M656 224 A32 32 0 0 1 720 224"/>
+    <path class="pluma" d="M624 224 A64 64 0 0 1 752 224"/>
+    <path class="pluma" d="M592 224 A96 96 0 0 1 784 224"/>
+    <circle class="pluma" cx="528" cy="72" r="30"/>
+  </svg>
+  <div class="cv__texto">
+    <p class="cv__nombre">Agrogallo</p>
+    <p class="cv__lema">Salud y belleza 100% natural</p>
+  </div>
+</div>
+</div></div>
+  </section>
+  <section class="ds-sec">
+    <h2 class="ds-h2">Botón</h2><p class="ds-sub">Primario, secundario, oro y texto</p>
+    <div class="ds-card"><div class="ag-root" style="margin:0;padding:24px;overflow:auto;">
+<div style="display:flex;flex-wrap:wrap;gap:16px;align-items:center;">
+  <a class="ag-btn ag-btn--primario" href="#">Comprar moringa</a>
+  <a class="ag-btn ag-btn--secundario" href="#">Ver las tres plantas</a>
+  <a class="ag-btn ag-btn--oro" href="#">Elige tu momento</a>
+  <a class="ag-btn ag-btn--texto" href="#">Conoce de dónde viene</a>
+  <button class="ag-btn ag-btn--primario" disabled>Agotado</button>
+</div>
+
+</div></div>
+  </section>
+  <section class="ds-sec">
+    <h2 class="ds-h2">Momento del día</h2><p class="ds-sub">Mañana, entreno y tarde</p>
+    <div class="ds-card"><div class="ag-root" style="margin:0;padding:24px;overflow:auto;">
+<div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;">
+  <span class="ag-momento ag-momento--manana"><span class="ag-momento__disco"></span>Mañana</span>
+  <span class="ag-momento ag-momento--entreno ag-momento--activo"><span class="ag-momento__disco"></span>Entreno</span>
+  <span class="ag-momento ag-momento--tarde"><span class="ag-momento__disco"></span>Tarde</span>
+</div>
+</div></div>
+  </section>
+  <section class="ds-sec">
+    <h2 class="ds-h2">Etiqueta de empaque</h2><p class="ds-sub">Etiqueta frontal de 100 g, una por planta</p>
+    <div class="ds-card"><div class="ag-root" style="margin:0;padding:24px;overflow:auto;">
+<div style="display:flex;gap:24px;flex-wrap:wrap;">
+  <div class="ag-etiqueta"><div class="ag-etiqueta__franja"></div><div class="ag-etiqueta__cuerpo">
+    <span class="ag-territorio">Producción propia</span>
+    <p class="ag-etiqueta__planta">Moringa</p>
+    <p class="ag-etiqueta__forma">Hoja en polvo</p>
+    <div class="ag-etiqueta__datos"><span>100 g</span><span>100% hoja</span></div>
+    <p class="ag-etiqueta__origen">Empacado en Daule, Guayas</p>
+  </div></div>
+  <div class="ag-etiqueta ag-etiqueta--jamaica"><div class="ag-etiqueta__franja"></div><div class="ag-etiqueta__cuerpo">
+    <span class="ag-territorio">Producción propia</span>
+    <p class="ag-etiqueta__planta">Jamaica</p>
+    <p class="ag-etiqueta__forma">Flor seca</p>
+    <div class="ag-etiqueta__datos"><span>100 g</span><span>100% flor</span></div>
+    <p class="ag-etiqueta__origen">Empacado en Daule, Guayas</p>
+  </div></div>
+</div>
+</div></div>
+  </section>
+  <section class="ds-sec">
+    <h2 class="ds-h2">Ficha de producto</h2><p class="ds-sub">Ficha para web y catálogo</p>
+    <div class="ds-card"><div class="ag-root" style="margin:0;padding:24px;overflow:auto;">
+<div class="ag-ficha">
+  <div class="ag-ficha__foto">Foto: batido en la mesa del desayuno, luz de mañana</div>
+  <div>
+    <span class="ag-momento ag-momento--manana"><span class="ag-momento__disco"></span>Mañana</span>
+    <p class="ag-ficha__nombre"><span class="ag-punto ag-punto--moringa"></span>Moringa en polvo</p>
+    <p class="ag-ficha__uso">Una cucharadita en tu batido o en un vaso de agua, antes de salir. Hoja entera, molida y empacada en Daule.</p>
+    <p class="ag-ficha__datos">100 g · 100% hoja · Producción propia</p>
+    <div style="display:flex;gap:16px;align-items:center;">
+      <a class="ag-btn ag-btn--primario" href="#">Comprar moringa</a>
+      <a class="ag-btn ag-btn--texto" href="#">Cómo usarla</a>
+    </div>
+  </div>
+</div>
+
+</div></div>
+  </section>
+  <section class="ds-sec">
+    <h2 class="ds-h2">Pieza social</h2><p class="ds-sub">Post 1:1 en papel y en verde</p>
+    <div class="ds-card"><div class="ag-root" style="margin:0;padding:24px;overflow:auto;">
+<div style="display:flex;gap:24px;">
+  <div class="ag-pieza">
+    <span class="ag-territorio">El día a día</span>
+    <p class="ag-pieza__titular">La mañana empieza con hoja verde.</p>
+    <div class="ag-pieza__pie">
+      <span class="ag-momento ag-momento--manana"><span class="ag-momento__disco"></span>Mañana</span>
+      <img src="assets/Logos/agrogallo-logo.png" alt="Agrogallo" style="height:40px;width:auto;display:block;">
+    </div>
+  </div>
+  <div class="ag-pieza ag-pieza--verde">
+    <svg class="ag-pieza__arcos" viewBox="0 0 200 200" aria-hidden="true"><circle cx="200" cy="200" r="42"/><circle cx="200" cy="200" r="78"/><circle cx="200" cy="200" r="114"/></svg>
+    <span class="ag-territorio">El hábito</span>
+    <p class="ag-pieza__titular">Tres días no hacen un hábito. Treinta, sí.</p>
+    <div class="ag-pieza__pie"><span style="font-weight:600;letter-spacing:.08em;text-transform:uppercase;">Moringa · 100 g</span></div>
+  </div>
+</div>
+</div></div>
+  </section>
+  <section class="ds-sec">
+    <h2 class="ds-h2">Con cuidado</h2><p class="ds-sub">Precauciones completas del neem</p>
+    <div class="ds-card"><div class="ag-root" style="margin:0;padding:24px;overflow:auto;">
+<div class="ag-cuidado">
+  <span class="ag-territorio">Con cuidado</span>
+  <p class="ag-cuidado__titulo">Antes de usar la hoja de neem</p>
+  <p class="ag-cuidado__texto">No la uses si estás embarazada o dando de lactar, ni se la des a niños.</p>
+  <p class="ag-cuidado__texto">Si tomas medicación para la diabetes o tienes una enfermedad del hígado o de los riñones, consulta a tu médico antes de usarla.</p>
+</div>
+</div></div>
+  </section>
+</main>
+</body>
+</html>
