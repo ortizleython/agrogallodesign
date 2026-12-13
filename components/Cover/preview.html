@@ -1,0 +1,39 @@
+<!-- @dsCard height=288 -->
+<!doctype html>
+<html><body style="margin:0;">
+<style>
+  .cv { position: relative; width: 960px; height: 288px; background: var(--surface-100); overflow: hidden; }
+  .cv svg { position: absolute; inset: 0; }
+  .verde { fill: var(--verde); }
+  .oro { fill: var(--oro); }
+  .ink { fill: var(--ink); }
+  .tint { fill: var(--verde-tint); }
+  [data-theme="dark"] .tint { fill: var(--verde-texto); }
+  .pluma { fill: none; stroke: var(--oro); stroke-width: var(--space-3); }
+  .cv__texto { position: absolute; left: 48px; bottom: 40px; max-width: 440px; }
+  .cv__nombre { font-family: var(--font-display); font-size: 88px; line-height: 84px; letter-spacing: -0.02em; color: var(--ink); margin: 0; }
+  .cv__lema { font-family: var(--font-text); font-size: 14px; line-height: 22px; color: var(--ink-muted); margin: 12px 0 0; }
+</style>
+<div class="cv">
+  <svg width="960" height="288" viewBox="0 0 960 288" aria-hidden="true">
+    <!--
+      blocks: verde 224×224 (space-28×2) bleeding top; oro 160×112 and ink 160×176 bleeding right; verde-tint band 224×64 (space-8×2) for relief
+      arrangement: one tall slab with a stacked pair on its right, all flush, square corners like radius-s
+      pattern: literal motif, concentric half-rings in oro, because the logo's tail is drawn as gold half-rings over green
+      steps/radii: ring pitch space-8 (32px), stroke space-3 (12px), loose ring r=30 at radius-full
+    -->
+    <rect class="verde" x="576" y="0" width="224" height="224"/>
+    <rect class="tint" x="576" y="224" width="224" height="64"/>
+    <rect class="oro" x="800" y="0" width="160" height="112"/>
+    <rect class="ink" x="800" y="112" width="160" height="176"/>
+    <path class="pluma" d="M656 224 A32 32 0 0 1 720 224"/>
+    <path class="pluma" d="M624 224 A64 64 0 0 1 752 224"/>
+    <path class="pluma" d="M592 224 A96 96 0 0 1 784 224"/>
+    <circle class="pluma" cx="528" cy="72" r="30"/>
+  </svg>
+  <div class="cv__texto">
+    <p class="cv__nombre">Agrogallo</p>
+    <p class="cv__lema">Salud y belleza 100% natural</p>
+  </div>
+</div>
+</body></html>
